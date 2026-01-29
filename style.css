@@ -6,7 +6,6 @@
     color: #ebf6fb;
     text-align: center;
     font-family: 'Times New Roman';
-    border: 2px solid red;
     overflow: hidden;
 }
 
@@ -72,4 +71,25 @@ button {
 .buttons {
     display: flex;
     justify-content: space-between;
+}
+
+.winner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.toggle {
+    display: none;
+}
+
+@media screen and (max-width: 600px) {
+    main {
+        justify-content: center;
+        height: 100vh;
+        padding: 0px 1rem 1rem;
+        width: 100vh;
+    }
 }
