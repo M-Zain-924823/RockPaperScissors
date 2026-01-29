@@ -11,19 +11,23 @@
     <main>
         <section>
             <h1>Rock Paper Scissors</h1>
-            <div class="players">
-                <span>Player</span>
-                <span>Computer</span>
-            </div>
             <div class="scores">
-                <span id="player-score">0</span>
-                <span id="computer-score">0</span>
+                <div class="player block">
+                    <span class="players">Player</span>
+                    <span id="player-score">0</span>
+                </div>
+                <div class="computer block">
+                    <span class="players">Computer</span>
+                    <span id="computer-score">0</span>
+                </div>
             </div>
         </section>
 
-        <section class="toggle">
-            <h2>Choose your move</h2>
-            <div>Moves left: <span id="moves">10</span></div>
+        <section class="second-section">
+            <div>
+                <h2>Choose your move</h2>
+                <div>Moves left: <span id="moves">10</span></div>
+            </div>
             <div class="buttons">
                 <button id="rock">Rock</button>
                 <button id="paper">Paper</button>
